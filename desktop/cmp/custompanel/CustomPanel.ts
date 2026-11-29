@@ -1,6 +1,6 @@
 import {code, p} from '@xh/hoist/cmp/layout';
 import {BoxProps, creates, hoistCmp, HoistProps} from '@xh/hoist/core';
-import {button} from '@xh/hoist/desktop/cmp/button';
+import {button} from '@xh/hoist/cmp/button';
 import {panel} from '@xh/hoist/desktop/cmp/panel';
 import '@xh/hoist/desktop/register';
 import {Icon} from '@xh/hoist/icon';
