@@ -44,7 +44,7 @@
     ]
   },
   "peerDependencies": {
-    "@xh/hoist": ">=91.0.0 || >=92.0.0-SNAPSHOT",
+    "@xh/hoist": ">=92.0.0-SNAPSHOT",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },
@@ -55,7 +55,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@xh/eslint-config": "^8.1.0",
-    "@xh/hoist": "^91.0.0",
+    "@xh/hoist": "next",
     "@xh/hoist-dev-utils": "^16.5.0",
     "@xh/hoist-docs": "^1.0.0",
     "@xh/hoist-docs-builder": "^1.0.0",
