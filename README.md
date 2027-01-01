@@ -61,8 +61,8 @@ and `deployRelease.yml` as its trusted publisher. Dependabot also needs `FONTAWE
 An organization would likely publish its internal packages to a private registry such as
 Artifactory or Nexus rather than to public npm.
 
-------------------------------------------
+---
 
-📫☎️🌎 info@xh.io | <https://xh.io>
+info@xh.io | <https://xh.io>
 
-Copyright © 2026 Extremely Heavy Industries Inc.
+Copyright Extremely Heavy Industries, Inc.

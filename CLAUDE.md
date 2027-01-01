@@ -78,8 +78,7 @@ Components follow the standard Hoist component-plus-model pattern, written as Ty
 - `index.ts` - re-exports the component and model (`export * from ...`).
 
 Modern Hoist components do NOT use React `propTypes` (typed props replace them). Source files carry
-no per-file copyright header, matching this repo's minimal convention (the "belongs to Hoist" header
-in hoist-react is specific to that repo - do not copy it here).
+no per-file copyright header.
 
 Styling uses Hoist CSS variables (e.g. `var(--xh-orange)`, `var(--xh-spacing)`) scoped under the
 component's `className` (`xh-custom-panel`). Check `node_modules/@xh/hoist/styles/vars.scss` for
